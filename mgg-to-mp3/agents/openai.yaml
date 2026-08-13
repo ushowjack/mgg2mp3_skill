@@ -1,0 +1,4 @@
+interface:
+  display_name: "MGG to MP3"
+  short_description: "Convert QQ Music MGG files to verified MP3"
+  default_prompt: "Use $mgg-to-mp3 to convert a QQ Music .mgg file or folder to verified 320 kbps MP3 files while preserving the sources."
